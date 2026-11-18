@@ -221,7 +221,7 @@ BuildRequires:	rust >= 1.85.0
 %if %{with gallium_rusticl} || %{with nvk}
 BuildRequires:	rust-bindgen >= 0.73.2
 %endif
-%{?with_nvk:BuildRequires:	rust-cbindgen >= 0.25}
+%{?with_nvk:BuildRequires:	rust-cbindgen >= 0.28}
 BuildRequires:	sed >= 4.0
 %if %{with clc}
 BuildRequires:	spirv-tools-devel >= 2024.3
