@@ -228,7 +228,7 @@ BuildRequires:	spirv-tools-devel >= 2024.3
 %endif
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	udev-devel
-BuildRequires:	venus-protocol
+%{?with_vulkan:BuildRequires:	venus-protocol}
 # wayland-{client,server}
 %{?with_wayland:BuildRequires:	wayland-devel >= %{wayland_ver}}
 %{?with_wayland:BuildRequires:	wayland-protocols >= 1.49}
